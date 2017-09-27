@@ -1,1 +1,1 @@
-Welcome to the doc wiki!
+ウェビオをご利用下さり、ありがとうございます。
