@@ -15,9 +15,13 @@ Google Sheetsにデータを貯めることで、ウェビオで集めたデー�
   
 ## チュートリアル
 
-### IFTTTアカウントの作成とAPIキーの取得
+### IFTTTアカウントの作成とWebhook URLの取得
 1. https://ifttt.com/ 右上の"Sign up"より、IFTTTに利用登録して下さい。Googleアカウントでログインしても、Facebookアカウントでログインしてもどちらでも構いません。  
-2. 
+2. IFTTTにログインできたら、上部の"Serch"で"Webhooks"を検索して下さい。  
+3. "Service"欄の"Webhooks"をクリックします。
+4. "Connect"をクリックします。するとページの右上に"Settings"というボタンが表示されます。
+5. "Settings"をクリックします。
+6. 表示されるWebhook用URLをメモします。
 
 ### ウェビオのデータ連携設定
 
