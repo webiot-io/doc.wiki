@@ -16,9 +16,7 @@ Google Sheetsにデータを貯めることで、ウェビオで集めたデー�
 ## チュートリアル
 
 ### IFTTTアカウントの作成とWebhook URLの取得
-> Webhook URLは、IFTTTにデータを送る際の送信先URLとなるものです。
-> あなたのIFTTTアカウントに紐づけるため、個別のURLが必要です。
->　 ここでは、あなたのWebhook URLをIFTTTの画面から取得する方法を説明します。
+> Webhook URLは、IFTTTにデータを送る際の送信先URLとなるものです。このURLは、一人一人違います。ここでは、あなたのWebhook URLをIFTTTの画面から取得する方法を説明します。
 
 1. https://ifttt.com/ 右上の"Sign up"より、IFTTTに利用登録して下さい。Googleアカウントでログインしても、Facebookアカウントでログインしてもどちらでも構いません。  
 2. IFTTTにログインできたら、上部の"Serch"で"Webhooks"を検索して下さい。  
