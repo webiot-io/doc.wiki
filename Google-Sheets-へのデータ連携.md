@@ -80,7 +80,9 @@ IFTTTでは、アプレットと呼ばれるものを作成することで、「
 
 ### Google Sheetsにデータが来ているか確認
 > 1. https://drive.google.com/ にログインします。
-> 2. My Drive > IFTTT > MakerWebhooks > webiot_test とフォルダを辿っていきます。すると、"IFTTT_Maker_Webhooks_Events"というシートが作成されているはずです。(出来るまでしばらく時間がかかることもあります。)
+> 2. My Drive > IFTTT > MakerWebhooks > webiot_test とフォルダを辿っていきます。
+
+すると、"IFTTT_Maker_Webhooks_Events"というシートが作成されているはずです。(出来るまでしばらく時間がかかることもあります。)
 該当のシートをひらけば、データをご覧いただけます。
 
 
