@@ -60,7 +60,11 @@ IFTTTでは、アプレットと呼ばれるものを作成することで、「
 次に「どんな動作」の設定です。
 >7. "that"をクリックします。
 >8. Choose Trigger 画面が表示されたら、"Google Drive"を選択します。
-
+>9. "Connect"をクリックして、IFTTTとGoogle Driveを接続します。画面に従って、IFTTTがGoogleにアクセスするのに同意して下さい。
+>10. "Choose action"画面が表示されたら、"Add row to spreadsheet"を選択します。
+>11. "Add row to spreadsheet"の設定画面は、デフォルトのままで問題ありません。あとで変更することも可能ですので、"Create action"をクリックします。
+>12. "Receive notifications when this Applet runs"はウザいのでOFFにすることをおすすめします。
+>13. "Finish"をクリックします。
 
 
 
