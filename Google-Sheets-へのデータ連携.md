@@ -50,11 +50,13 @@ IFTTTでは、アプレットと呼ばれるものを作成することで、「
 
 >1. IFTTTに戻り、ページ上部の"My Applets"をクリックします。
 >2. 右上の"New Applet"をクリックします。  
+
 まずは「どんな場合」の設定です。
 >3. "this"をクリックします。検索窓が表示されるので、"Webhooks"を検索し、クリックします。
 >4. Choose Trigger 画面が表示されたら、"Receive a web request"を選択します。
 >5. Event Name 欄に先ほどウェビオに設定したURL中のイベント名(上記例ではwebiot_test)を入力します。
 >6. "Create Trigger"をクリックします。  
+
 次に「どんな動作」の設定です。
 >7. "that"をクリックします。
 >8. Choose Trigger 画面が表示されたら、"Google Drive"を選択します。
