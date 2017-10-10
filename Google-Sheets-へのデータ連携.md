@@ -37,8 +37,9 @@ Webhook URLは、IFTTTにデータを送る際の送信先URLとなるもので�
 >     https://maker.ifttt.com/trigger/webiot_test/with/key/***************  
     * webiot_test部分は、お好きな名前(イベント名)に変更して下さい  
     * *************** 部分は、前セクションでメモったWebhook用URLの最後の部分を入れて下さい。
->7. BODY欄に、下記の文字列を入力します。この形式は、IFTTTの仕様に合わせたものです。  
-    { "value1" : "{{datatype}}", "value2" : "{{value}}", "value3" : "{{unit}}" }
+>7. BODY欄に、下記の文字列(JSON)を入力します。  
+    この例では、IFTTTの仕様(value1〜3)に合わせて、ウェビオID、データ種別、データ値を送信します。
+    { "value1" : "{{id}}", "value2" : "{{datatype}}", "value3" : "{{value}}" }
 >8. "次へ"をクリックして、テスト画面に移動します。
 >9. "テスト"をクリックします。「200 Congratulations! You've fired the webiot_test event」と表示されれば、成功です。何らかのエラーが表示される場合は、URL、BODYの内容を今一度見直してみて下さい。
 >10. "設定する"をクリックして、設定を保存します。
