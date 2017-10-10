@@ -39,10 +39,24 @@ Google Sheetsにデータを貯めることで、ウェビオで集めたデー�
 > *************** 部分は、前セクションでメモったWebhook用URLの最後の部分を入れて下さい。
 7. BODY欄に、下記の文字列を入力します。この形式は、IFTTTの仕様に合わせたものです。  
     { "value1" : "{{datatype}}", "value2" : "{{value}}", "value3" : "{{unit}}" }
+8. "次へ"をクリックして、テスト画面に移動します。
+9. "テスト"をクリックします。「200 Congratulations! You've fired the webiot_test event」と表示されれば、成功です。何らかのエラーが表示される場合は、URL、BODYの内容を今一度見直してみて下さい。
+10. "設定する"をクリックして、設定を保存します。
 
-### IFTTTのレシピ作成
+### IFTTTのアプレット作成
+> IFTTTでは、アプレットと呼ばれるものを作成することで、「どんな場合」に「どんな動作」をするかを定義します。
+> ここでは、「ウェビオからの信号をWebhookで受け取った」ら、「Google Drive(のGoogle Sheets)に書き込む」というアプレットを作成します。
 
-
+1. IFTTTに戻り、ページ上部の"My Applets"をクリックします。
+2. 右上の"New Applet"をクリックします。
+> まずは「どんな場合」の設定です。
+3. "this"をクリックします。検索窓が表示されるので、"Webhooks"を検索し、クリックします。
+4. Choose Trigger 画面が表示されたら、"Receive a web request"を選択します。
+5. Event Name 欄に先ほどウェビオに設定したURL中のイベント名(上記例ではwebiot_test)を入力します。
+6. "Create Trigger"をクリックします。
+> 次に「どんな動作」の設定です。
+7. "that"をクリックします。
+8. Choose Trigger 画面が表示されたら、"Google Drive"を選択します。
 
 
 
