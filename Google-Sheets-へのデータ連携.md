@@ -64,7 +64,24 @@ IFTTTでは、アプレットと呼ばれるものを作成することで、「
 >10. "Choose action"画面が表示されたら、"Add row to spreadsheet"を選択します。
 >11. "Add row to spreadsheet"の設定画面は、デフォルトのままで問題ありません。あとで変更することも可能ですので、"Create action"をクリックします。
 >12. "Receive notifications when this Applet runs"はウザいのでOFFにすることをおすすめします。
->13. "Finish"をクリックします。
+>13. "Finish"をクリックします。  
+以上で設定は完了です！
+
+### IFTTTにデータが来ているか確認
+>1. IFFTTTのページ上部の"My Applets"をクリック。
+>2. 作成したアプレットを選択。
+>3. 設定マーク(歯車のマーク)をクリック
+>4. "View activity log"をクリック
+ウェビオからデータが届いている場合、"Applet ran"という項目がいくつか出来ているはずです。
+もし何も表示されない場合は、アプレット作成後にデータが飛んで来ているか、
+ウェビオのコンソールでご確認下さい。
+
+### Google Sheetsにデータが来ているか確認
+> 1. https://drive.google.com/ にログインします。
+> 2. My Drive > IFTTT > MakerWebhooks > webiot_test とフォルダを辿っていきます。すると、"IFTTT_Maker_Webhooks_Events"というシートが作成されているはずです。(出来るまでしばらく時間がかかることもあります。)
+該当のシートをひらけば、データをご覧いただけます。
+
+
 
 
 
