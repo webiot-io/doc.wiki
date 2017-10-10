@@ -6,13 +6,13 @@ Google Sheetsにデータを貯めることで、ウェビオで集めたデー�
 ## しくみ  
 ウェビオから直接Google Sheetsへデータを投げることはできませんが、IFTTTというウェブサービス(無料)を経由することで、ウェビオのデータをGoogle Sheetsに貯めることができます。
 
-概念図
-    ウェビオ
-    ↓ (1)
-    IFTTT
-    ↓ (2)
-    Google Sheets
-
+概念図  
+    ウェビオ  
+    ↓ (1)  
+    IFTTT  
+    ↓ (2)  
+    Google Sheets  
+  
 ## チュートリアル
 
 ### IFTTTアカウントの作成とAPIキーの取得
