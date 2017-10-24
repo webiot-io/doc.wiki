@@ -15,6 +15,7 @@
 
 ### ウェビオコンソール
 * [データ連携](https://github.com/webiot-io/doc/wiki/%E3%83%87%E3%83%BC%E3%82%BF%E9%80%A3%E6%90%BA) 
+* [対応ブラウザ](https://github.com/webiot-io/doc/wiki/%E5%AF%BE%E5%BF%9C%E3%83%96%E3%83%A9%E3%82%A6%E3%82%B6)
 
 ## リンク
 * [ウェビオ ウェブサイト](https://webiot.io/)
