@@ -46,7 +46,7 @@ Webhook URLは、IFTTTにデータを送る際の送信先URLとなるもので�
 
 ### IFTTTのアプレット作成
 IFTTTでは、アプレットと呼ばれるものを作成することで、「どんな場合」に「どんな動作」をするかを定義します。
-ここでは、「ウェビオからの信号をWebhookで受け取った」ら、「Google Drive(のGoogle Sheets)に書き込む」というアプレットを作成します。
+ここでは、「ウェビオからの信号をWebhookで受け取った」ら、「Google Sheetsに書き込む」というアプレットを作成します。
 
 >1. IFTTTに戻り、ページ上部の"My Applets"をクリックします。
 >2. 右上の"New Applet"をクリックします。  
@@ -59,7 +59,7 @@ IFTTTでは、アプレットと呼ばれるものを作成することで、「
 
 次に「どんな動作」の設定です。
 >7. "that"をクリックします。
->8. Choose Trigger 画面が表示されたら、"Google Drive"を選択します。
+>8. Choose Trigger 画面が表示されたら、"Google Sheets"を選択します。
 >9. "Connect"をクリックして、IFTTTとGoogle Driveを接続します。画面に従って、IFTTTがGoogleにアクセスするのに同意して下さい。
 >10. "Choose action"画面が表示されたら、"Add row to spreadsheet"を選択します。
 >11. "Add row to spreadsheet"の設定画面は、デフォルトのままで問題ありません。あとで変更することも可能ですので、"Create action"をクリックします。
