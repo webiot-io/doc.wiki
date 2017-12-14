@@ -9,6 +9,7 @@
 ### センサー
 * [温度・湿度・気圧センサー](https://github.com/webiot-io/doc/wiki/%E6%B8%A9%E5%BA%A6%E3%83%BB%E6%B9%BF%E5%BA%A6%E3%83%BB%E6%B0%97%E5%9C%A7%E3%82%BB%E3%83%B3%E3%82%B5%E3%83%BC)
 * [加速度センサー](https://github.com/webiot-io/doc/wiki/%E5%8A%A0%E9%80%9F%E5%BA%A6%E3%82%BB%E3%83%B3%E3%82%B5%E3%83%BC)
+* [人感センサー](https://github.com/webiot-io/doc/wiki/%E4%BA%BA%E6%84%9F%E3%82%BB%E3%83%B3%E3%82%B5%E3%83%BC)
 
 ### ゲートウェイ
 * [ゲートウェイ](https://github.com/webiot-io/doc/wiki/%E3%82%B2%E3%83%BC%E3%83%88%E3%82%A6%E3%82%A7%E3%82%A4)
