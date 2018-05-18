@@ -1,10 +1,11 @@
 ## [ウェビオドキュメント](https://github.com/webiot-io/doc/wiki)
 
 ### 料金
-* [料金・支払・配送・返却について](https://github.com/webiot-io/doc/wiki/%E6%96%99%E9%87%91%E3%83%BB%E9%85%8D%E9%80%81%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)
+* [料金・支払・配送・返却について](https://github.com/webiot-io/doc/wiki/%E6%96%99%E9%87%91%E3%83%BB%E6%94%AF%E6%89%95%E3%83%BB%E9%85%8D%E9%80%81%E3%83%BB%E8%BF%94%E5%8D%B4%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)
 
 ### ガイド
-* [クイックスタートガイド](https://github.com/webiot-io/doc/wiki/%E6%96%99%E9%87%91%E3%83%BB%E6%94%AF%E6%89%95%E3%83%BB%E9%85%8D%E9%80%81%E3%83%BB%E8%BF%94%E5%8D%B4%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6) 
+* [クイックスタートガイド]() 
+
 * [Google Sheetsへのデータ連携](https://github.com/webiot-io/doc/wiki/Google-Sheets-%E3%81%B8%E3%81%AE%E3%83%87%E3%83%BC%E3%82%BF%E9%80%A3%E6%90%BA)
 
 * [IoTデータ可視化サービスAmbientで簡単グラフ化](https://ambidata.io/blog/2017/12/18/webiot/) (外部リンク)
