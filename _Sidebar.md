@@ -1,6 +1,6 @@
 ## [ウェビオドキュメント](https://github.com/webiot-io/doc/wiki)
 
-## 料金
+### 料金
 * [料金・配送について](https://github.com/webiot-io/doc/wiki/%E6%96%99%E9%87%91%E3%83%BB%E9%85%8D%E9%80%81%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)
 
 ### ガイド
