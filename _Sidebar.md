@@ -1,7 +1,7 @@
 ## [ウェビオドキュメント](https://github.com/webiot-io/doc/wiki)
 
 ### 料金
-* [料金・配送について](https://github.com/webiot-io/doc/wiki/%E6%96%99%E9%87%91%E3%83%BB%E9%85%8D%E9%80%81%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)
+* [料金・支払・配送・返却について](https://github.com/webiot-io/doc/wiki/%E6%96%99%E9%87%91%E3%83%BB%E9%85%8D%E9%80%81%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)
 
 ### ガイド
 * [クイックスタートガイド](https://github.com/webiot-io/doc/wiki/%E3%82%AF%E3%82%A4%E3%83%83%E3%82%AF%E3%82%B9%E3%82%BF%E3%83%BC%E3%83%88%E3%82%AC%E3%82%A4%E3%83%89) 
