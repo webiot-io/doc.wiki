@@ -14,6 +14,7 @@
 * [加速度センサー](https://github.com/webiot-io/doc/wiki/%E5%8A%A0%E9%80%9F%E5%BA%A6%E3%82%BB%E3%83%B3%E3%82%B5%E3%83%BC)
 * [人感センサー](https://github.com/webiot-io/doc/wiki/%E4%BA%BA%E6%84%9F%E3%82%BB%E3%83%B3%E3%82%B5%E3%83%BC)
 * [超音波距離センサー](https://github.com/webiot-io/doc/wiki/%E8%B6%85%E9%9F%B3%E6%B3%A2%E8%B7%9D%E9%9B%A2%E3%82%BB%E3%83%B3%E3%82%B5%E3%83%BC)
+* [ボタンセンサー](https://github.com/webiot-io/doc/wiki/%E3%83%9C%E3%82%BF%E3%83%B3%E3%82%BB%E3%83%B3%E3%82%B5%E3%83%BC)
 
 ### ゲートウェイ
 * [ゲートウェイ](https://github.com/webiot-io/doc/wiki/%E3%82%B2%E3%83%BC%E3%83%88%E3%82%A6%E3%82%A7%E3%82%A4)
