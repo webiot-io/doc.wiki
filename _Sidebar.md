@@ -17,6 +17,7 @@
 * [ボタンセンサー](https://github.com/webiot-io/doc/wiki/%E3%83%9C%E3%82%BF%E3%83%B3%E3%82%BB%E3%83%B3%E3%82%B5%E3%83%BC)
 * [CO2センサー](https://github.com/webiot-io/doc/wiki/CO2%E3%82%BB%E3%83%B3%E3%82%B5%E3%83%BC)
 * [照度センサー](https://github.com/webiot-io/doc/wiki/%E7%85%A7%E5%BA%A6%E3%82%BB%E3%83%B3%E3%82%B5%E3%83%BC)
+* [ドア開閉センサー](https://github.com/webiot-io/doc/wiki/%E3%83%89%E3%82%A2%E9%96%8B%E9%96%89%E3%82%BB%E3%83%B3%E3%82%B5%E3%83%BC)
 
 ### ゲートウェイ
 * [ゲートウェイ](https://github.com/webiot-io/doc/wiki/%E3%82%B2%E3%83%BC%E3%83%88%E3%82%A6%E3%82%A7%E3%82%A4)
