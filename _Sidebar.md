@@ -20,6 +20,7 @@
 * [ドア開閉センサー](https://github.com/webiot-io/doc/wiki/%E3%83%89%E3%82%A2%E9%96%8B%E9%96%89%E3%82%BB%E3%83%B3%E3%82%B5%E3%83%BC)
 * [騒音センサー](https://github.com/webiot-io/doc/wiki/%E9%A8%92%E9%9F%B3%E3%82%BB%E3%83%B3%E3%82%B5%E3%83%BC)
 * [赤外線放射温度センサー](https://github.com/webiot-io/doc/wiki/%E8%B5%A4%E5%A4%96%E7%B7%9A%E6%94%BE%E5%B0%84%E6%B8%A9%E5%BA%A6%E3%82%BB%E3%83%B3%E3%82%B5%E3%83%BC)
+* [着座センサー](https://github.com/webiot-io/doc/wiki/%E7%9D%80%E5%BA%A7%E3%82%BB%E3%83%B3%E3%82%B5%E3%83%BC)  
 
 ### ゲートウェイ
 * [ゲートウェイ](https://github.com/webiot-io/doc/wiki/%E3%82%B2%E3%83%BC%E3%83%88%E3%82%A6%E3%82%A7%E3%82%A4)
