@@ -11,7 +11,7 @@
 
 * [IoTデータ可視化サービスAmbientで簡単グラフ化](https://ambidata.io/blog/2017/12/18/webiot/) (外部リンク)
 
-* [よくある質問](https://github.com/webiot-io/doc/wiki/%E3%82%88%E3%81%8F%E3%81%82%E3%82%8B%E8%B3%AA%E5%95%8F-(FAQ))
+* [よくある質問 (FAQ)](https://github.com/webiot-io/doc/wiki/%E3%82%88%E3%81%8F%E3%81%82%E3%82%8B%E8%B3%AA%E5%95%8F-(FAQ))
 
 ### センサー
 * [温度・湿度・気圧センサー](https://github.com/webiot-io/doc/wiki/%E6%B8%A9%E5%BA%A6%E3%83%BB%E6%B9%BF%E5%BA%A6%E3%83%BB%E6%B0%97%E5%9C%A7%E3%82%BB%E3%83%B3%E3%82%B5%E3%83%BC)
