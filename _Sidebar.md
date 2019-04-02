@@ -6,6 +6,7 @@
 ### ガイド
 * [クイックスタートガイド](https://github.com/webiot-io/doc/wiki/%E3%82%AF%E3%82%A4%E3%83%83%E3%82%AF%E3%82%B9%E3%82%BF%E3%83%BC%E3%83%88%E3%82%AC%E3%82%A4%E3%83%89) 
 * [Google Sheetsへのデータ連携](https://github.com/webiot-io/doc/wiki/Google-Sheets-%E3%81%B8%E3%81%AE%E3%83%87%E3%83%BC%E3%82%BF%E9%80%A3%E6%90%BA)
+* [LINEへの通知方法](https://github.com/webiot-io/doc/wiki/LINE%E3%81%B8%E3%81%AE%E9%80%9A%E7%9F%A5%E6%96%B9%E6%B3%95)
 
 * [IoTデータ可視化サービスAmbientで簡単グラフ化](https://ambidata.io/blog/2017/12/18/webiot/) (外部リンク)
 
